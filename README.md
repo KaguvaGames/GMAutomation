@@ -83,7 +83,6 @@ On 2026-12-19, with GameMaker runtime 2024.14.4.268, VM builds. The numbers are 
 - **Other GameMaker versions** than runtime 2024.14.4.268.
 - **The self-test inside the game on Android**, because an app there can't be given the option that starts it. The outside tests ran.
 - `tools/windows/build.ps1` and `tools/mac/build_mac.sh`: the same steps ran from other scripts.
-- `tools/windows/apk.ps1` in its last form. It built an APK before its last change (a Gradle folder of its own). The last test on Android used that APK with the newest game data put in.
 
 ## Licence
 
