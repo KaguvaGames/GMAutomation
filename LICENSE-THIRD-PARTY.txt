@@ -1,0 +1,13 @@
+The extension (extensions/GMAutomation, the scripts GMAutomation_*, obj_automation) and the Python tool contain no work of
+others.
+
+The sample game uses one font, as a picture of its letters (fonts/fnt_demo):
+
+    Aileron SemiBold by Sora Sagano, CC0 1.0 (public domain), https://dotcolon.net/fonts/aileron
+
+Its sprites are drawn by tools/make_resources.py.
+
+The idea of an "automation bridge" into a running game comes from Defold's extension of that name. No code of it was used,
+nor of the MCP bridges for GameMaker that exist.
+
+To run the tools you need Python (Python Software Foundation License), which isn't included.

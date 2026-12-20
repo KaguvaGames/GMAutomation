@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMAutomation_api",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMAutomation_api",
+  "parent":{"name":"GMAutomation","path":"folders/GMAutomation.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

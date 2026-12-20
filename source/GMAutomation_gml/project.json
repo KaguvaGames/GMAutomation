@@ -1,0 +1,21 @@
+{
+  "name": "GMAutomation",
+  "kit": "GMAutomation",
+  "configs": ["Automation"],
+  "objects": {
+    "obj_automation": {"persistent": true, "folder": "GMAutomation"},
+    "obj_app": {"persistent": true},
+    "obj_autotest": {"persistent": true},
+    "obj_hero": {"sprite": "spr_hero"},
+    "obj_enemy": {},
+    "obj_bat": {"sprite": "spr_bat", "parent": "obj_enemy"},
+    "obj_coin": {"sprite": "spr_coin"},
+    "obj_lab_target": {"sprite": "spr_coin"}
+  },
+  "rooms": {
+    "rm_menu": {"instances": ["obj_app", "obj_menu"]},
+    "rm_game": {"size": [1920, 1080], "view": [1280, 720], "colour": 4286336562, "instances": ["obj_game", ["obj_hero", 640, 540], ["obj_bat", 1300, 300], ["obj_bat", 1500, 800]]},
+    "rm_result": {"instances": ["obj_result"]},
+    "rm_lab": {"colour": 4284428306, "instances": [["obj_lab_target", 900, 300], ["obj_lab_target", 1050, 300], "obj_lab"]}
+  }
+}

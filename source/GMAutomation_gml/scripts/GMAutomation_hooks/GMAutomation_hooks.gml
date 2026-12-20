@@ -1,0 +1,79 @@
+// GMAutomation: what belongs to the configuration "Automation" and to no other. Make a configuration with this name in
+// GameMaker (top right, the name of the target, then Configurations). In every other configuration the lines below don't
+// exist, and your game is compiled as if this file weren't there.
+//
+// The macros send the game's own calls through GMAutomation, so that a test can press, type and play without a change in
+// your code. To leave a function alone, put // before its line. Another name for the configuration:
+//     python tools/make_hooks.py <name>
+
+#macro AUTOMATION_ENABLED false
+#macro Automation:AUTOMATION_ENABLED true
+#macro AUTOMATION_HOOKS false
+#macro Automation:AUTOMATION_HOOKS true
+
+#macro Automation:mouse_x automation_hook_mouse_x()
+#macro Automation:mouse_y automation_hook_mouse_y()
+#macro Automation:device_mouse_x automation_hook_device_mouse_x
+#macro Automation:device_mouse_y automation_hook_device_mouse_y
+#macro Automation:device_mouse_raw_x automation_hook_device_mouse_raw_x
+#macro Automation:device_mouse_raw_y automation_hook_device_mouse_raw_y
+#macro Automation:device_mouse_x_to_gui automation_hook_device_mouse_x_to_gui
+#macro Automation:device_mouse_y_to_gui automation_hook_device_mouse_y_to_gui
+
+#macro Automation:device_mouse_check_button automation_hook_device_mouse_check_button
+#macro Automation:device_mouse_check_button_pressed automation_hook_device_mouse_check_button_pressed
+#macro Automation:device_mouse_check_button_released automation_hook_device_mouse_check_button_released
+
+#macro Automation:mouse_check_button automation_hook_mouse_check_button
+#macro Automation:mouse_check_button_pressed automation_hook_mouse_check_button_pressed
+#macro Automation:mouse_check_button_released automation_hook_mouse_check_button_released
+#macro Automation:mouse_wheel_up automation_hook_mouse_wheel_up
+#macro Automation:mouse_wheel_down automation_hook_mouse_wheel_down
+#macro Automation:mouse_clear automation_hook_mouse_clear
+
+#macro Automation:window_mouse_get_x automation_hook_window_mouse_get_x
+#macro Automation:window_mouse_get_y automation_hook_window_mouse_get_y
+
+#macro Automation:keyboard_check automation_hook_keyboard_check
+#macro Automation:keyboard_check_pressed automation_hook_keyboard_check_pressed
+#macro Automation:keyboard_check_released automation_hook_keyboard_check_released
+#macro Automation:keyboard_check_direct automation_hook_keyboard_check_direct
+#macro Automation:keyboard_clear automation_hook_keyboard_clear
+#macro Automation:io_clear automation_hook_io_clear
+
+#macro Automation:gamepad_is_supported automation_hook_gamepad_is_supported
+#macro Automation:gamepad_get_device_count automation_hook_gamepad_get_device_count
+#macro Automation:gamepad_is_connected automation_hook_gamepad_is_connected
+#macro Automation:gamepad_get_description automation_hook_gamepad_get_description
+#macro Automation:gamepad_button_count automation_hook_gamepad_button_count
+#macro Automation:gamepad_axis_count automation_hook_gamepad_axis_count
+
+#macro Automation:gamepad_button_check automation_hook_gamepad_button_check
+#macro Automation:gamepad_button_check_pressed automation_hook_gamepad_button_check_pressed
+#macro Automation:gamepad_button_check_released automation_hook_gamepad_button_check_released
+#macro Automation:gamepad_button_value automation_hook_gamepad_button_value
+#macro Automation:gamepad_axis_value automation_hook_gamepad_axis_value
+
+#macro Automation:window_has_focus automation_hook_window_has_focus
+
+#macro Automation:get_timer automation_hook_get_timer
+#macro Automation:current_time automation_hook_current_time()
+#macro Automation:delta_time automation_hook_delta_time()
+#macro Automation:randomise automation_hook_randomise
+#macro Automation:randomize automation_hook_randomise
+
+#macro Automation:show_debug_message automation_hook_show_debug_message
+
+#macro Automation:instance_deactivate_all automation_hook_instance_deactivate_all
+#macro Automation:instance_deactivate_region automation_hook_instance_deactivate_region
+
+#macro Automation:draw_text automation_hook_draw_text
+#macro Automation:draw_text_ext automation_hook_draw_text_ext
+#macro Automation:draw_text_transformed automation_hook_draw_text_transformed
+#macro Automation:draw_text_color automation_hook_draw_text_color
+#macro Automation:draw_text_colour automation_hook_draw_text_color
+#macro Automation:draw_text_ext_color automation_hook_draw_text_ext_color
+#macro Automation:draw_text_ext_colour automation_hook_draw_text_ext_color
+
+#macro Automation:draw_text_transformed_color automation_hook_draw_text_transformed_color
+#macro Automation:draw_text_transformed_colour automation_hook_draw_text_transformed_color
