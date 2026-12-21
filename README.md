@@ -84,6 +84,11 @@ On 2026-12-19, with GameMaker runtime 2024.14.4.268, VM builds. The numbers are 
 - **The self-test inside the game on Android**, because an app there can't be given the option that starts it. The outside tests ran.
 - `tools/windows/build.ps1` and `tools/mac/build_mac.sh`: the same steps ran from other scripts.
 
+## Support
+
+GMAutomation is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 Free to use, also for games you sell, with the credit line **"Uses GMAutomation by Kaguva Games"**: see [LICENSE](LICENSE). The sample game uses the font Aileron (CC0): [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt).
