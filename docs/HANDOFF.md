@@ -33,7 +33,7 @@ python tests/security/attacks.py --game <build> --release <exe of the configurat
 python tests/tools/check_tools.py --game <build>
 ```
 
-The self-test inside the game: `-autotest`, the environment variable `GMAUTOMATION_AUTOTEST=1`, or `?autotest=1` in a browser. The log `gmautomation_autotest_log.txt` ends with `RESULT=PASS` or `RESULT=FAIL`.
+The self-test inside the game: `-autotest`, the environment variable `GMAUTOMATION_AUTOTEST=1`, `?autotest=1` in a browser, or an APK built with `tools/windows/apk.ps1 -SelfTest` (Android). The log `gmautomation_autotest_log.txt` ends with `RESULT=PASS` or `RESULT=FAIL`.
 
 Building: `tools/windows/build.ps1`, `tools/windows/apk.ps1`, `tools/mac/build_mac.sh`, `tools/mac/build_simulator.sh`. They build a copy. Never run `gm-cli resourcetool` on the project: it rewrites all of it.
 

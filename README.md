@@ -58,7 +58,7 @@ A tool that can press buttons and change variables must not be in the hands of o
 
 ## What was tested
 
-On 2026-12-19, with GameMaker runtime 2024.14.4.268, VM builds. The numbers are passed / failed.
+On 2026-12-19 (real phones 2026-12-22), with GameMaker runtime 2024.14.4.268, VM builds. The numbers are passed / failed.
 
 | | Tests from outside | Attacks | Recorder, command line, MCP | Self-test in the game |
 |---|---|---|---|---|
@@ -67,7 +67,9 @@ On 2026-12-19, with GameMaker runtime 2024.14.4.268, VM builds. The numbers are 
 | Linux (Ubuntu 24.04, in a virtual machine) | 40 / 0 | 81 / 0 | 44 / 0 | 32 / 0 |
 | HTML5 (Edge without a window) | 39 / 0, 1 skipped | 30 / 0 | 32 / 0 | 32 / 0 |
 | Android 15 (emulator) | 40 / 0 | 30 / 0 | 32 / 0 | not run |
+| Pixel 9 (Android 17, real phone) | not tried | not tried | not tried | 32 / 0 |
 | iOS (simulator, iPhone 17e) | 40 / 0 | 30 / 0 | 32 / 0 | 32 / 0 |
+| iPhone 13 (real phone) | not tried | not tried | not tried | 32 / 0 |
 
 - Phones and browsers have fewer attacks: those on the tool itself and on the program of the game are only for desktops.
 - One recording, made on Windows, is replayed on every platform but HTML5, where the same seed gives other dice.
@@ -75,13 +77,13 @@ On 2026-12-19, with GameMaker runtime 2024.14.4.268, VM builds. The numbers are 
 
 ## Not tried
 
-- **Real phones and tablets.** Android ran in an emulator and iOS in a simulator, both on a Mac. A real Android phone should work the same way through USB. A real iPhone has to connect over Wi-Fi with `--lan`, which no phone has tried.
+- **A tool on a computer driving a real phone.** On the Pixel 9 and the iPhone 13 only the self-test inside the game ran: it gives the commands itself, inside the phone. The tests from outside ran on the Android emulator and the iOS simulator. A real Android phone should work the same way through USB. A real iPhone has to connect over Wi-Fi with `--lan`, which no phone has tried.
 - **YYC builds.** All tests used VM builds.
 - **Firefox and Safari.** The browser tests ran in Edge without a window.
 - **A real gamepad** plugged in during a test. Only pretended ones were used.
 - **An AI assistant playing by itself.** The MCP server was tested with a script that speaks MCP.
 - **Other GameMaker versions** than runtime 2024.14.4.268.
-- **The self-test inside the game on Android**, because an app there can't be given the option that starts it. The outside tests ran.
+- **The self-test inside the game on the Android emulator.** It ran on the real Pixel 9, from an APK built with `tools/windows/apk.ps1 -SelfTest`.
 - `tools/windows/build.ps1` and `tools/mac/build_mac.sh`: the same steps ran from other scripts.
 
 ## Support
