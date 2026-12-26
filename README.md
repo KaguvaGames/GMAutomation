@@ -22,6 +22,20 @@ def test_winning_a_round(game):
 
 GMAutomation isn't made or endorsed by YoYo Games.
 
+## When to use it
+
+**A good choice for:**
+
+- Playing through your game by script before every release: tap, wait, check a variable, take a picture.
+- Giving an AI assistant a way to look at your game and play it, though we tested that part only with a script.
+- Repeating a bug: play it once by hand and replay it frame by frame.
+
+**Better with something else:**
+
+- Small games you can play through in a few minutes: testing by hand is less work than writing and keeping scripts.
+- Learning about crashes on players' devices: GMSentry reports those, and this tool stays out of your release.
+- Tests on real phones: driving one from a computer was not tried, only emulators, so check phones by hand.
+
 ## Start
 
 [docs/GUIDE.md](docs/GUIDE.md): the first test in 5 minutes. In short:
