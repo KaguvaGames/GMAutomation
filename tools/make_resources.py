@@ -225,7 +225,7 @@ def extension():
     option = lambda n, d, text, shown, t, guid: {"$GMExtensionOption": "", "%Name": n, "defaultValue": d, "description": text, "displayName": shown, "exportToINI": False, "extensionId": None,
                                                  "guid": guid, "hidden": False, "listItems": [], "name": n, "optType": t, "resourceType": "GMExtensionOption", "resourceVersion": "2.0"}
     e = {"$GMExtension": "", "%Name": "GMAutomation", "androidactivityinject": None, "androidclassname": "", "androidcodeinjection": "", "androidinject": None, "androidmanifestinject": None,
-         "androidPermissions": [], "androidProps": False, "androidsourcedir": "", "author": "Kaguva Games", "classname": "", "copyToTargets": -1, "description": "", "exportToGame": True,
+         "androidPermissions": [], "androidProps": False, "androidsourcedir": "", "author": "Kaguva", "classname": "", "copyToTargets": -1, "description": "", "exportToGame": True,
          "extensionVersion": "1.0.0",
          "files": [{"$GMExtensionFile": "", "%Name": "", "constants": [], "copyToTargets": 32, "filename": "GMAutomation.js", "final": "", "functions": fns, "init": "", "kind": 5, "name": "",
                     "origname": "", "ProxyFiles": [], "resourceType": "GMExtensionFile", "resourceVersion": "2.0", "uncompress": False, "usesRunnerInterface": False}],

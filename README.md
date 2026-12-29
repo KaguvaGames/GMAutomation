@@ -102,9 +102,9 @@ On 2026-12-19 (real phones 2026-12-22), with GameMaker runtime 2024.14.4.268, VM
 
 ## Support
 
-GMAutomation is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMAutomation is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
-Free to use, also for games you sell, with the credit line **"Uses GMAutomation by Kaguva Games"**: see [LICENSE](LICENSE). The sample game uses the font Aileron (CC0): [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt).
+Free to use, also for games you sell, with the credit line **"Uses GMAutomation by Kaguva"**: see [LICENSE](LICENSE). The sample game uses the font Aileron (CC0): [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt).
